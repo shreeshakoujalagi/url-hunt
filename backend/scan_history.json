@@ -1,0 +1,306 @@
+[
+    {
+        "url": "http://apple-support-verify-id.com",
+        "prediction": "Phishing",
+        "confidence": 100.0,
+        "risk_level": "High",
+        "features": {
+            "url_length": 34,
+            "num_dots": 1,
+            "https": 0,
+            "is_ip": 0,
+            "special_chars": 3,
+            "num_hyphens": 3,
+            "suspicious_keywords": 1,
+            "num_subdomains": 0,
+            "entropy": 4.172185915404347
+        },
+        "recommendation": "Avoid visiting this website. It exhibits strong phishing characteristics.",
+        "timestamp": "2026-05-13T12:45:02.134946"
+    },
+    {
+        "url": "https://www.youtube.com/",
+        "prediction": "Safe",
+        "confidence": 100.0,
+        "risk_level": "Low",
+        "features": {
+            "url_length": 24,
+            "num_dots": 2,
+            "https": 1,
+            "is_ip": 0,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 1,
+            "entropy": 3.740601562950723
+        },
+        "recommendation": "This URL appears to be safe.",
+        "timestamp": "2026-05-13T12:44:06.912783"
+    },
+    {
+        "url": "http://apple-support-verify-id.com",
+        "prediction": "Phishing",
+        "confidence": 100.0,
+        "risk_level": "High",
+        "features": {
+            "url_length": 34,
+            "num_dots": 1,
+            "https": 0,
+            "is_ip": 0,
+            "special_chars": 3,
+            "num_hyphens": 3,
+            "suspicious_keywords": 1,
+            "num_subdomains": 0,
+            "entropy": 4.172185915404347
+        },
+        "recommendation": "Avoid visiting this website. It exhibits strong phishing characteristics.",
+        "timestamp": "2026-05-12T12:24:33.626816"
+    },
+    {
+        "url": "https://github.com/",
+        "prediction": "Safe",
+        "confidence": 94.0,
+        "risk_level": "Low",
+        "features": {
+            "url_length": 19,
+            "num_dots": 1,
+            "https": 1,
+            "is_ip": 0,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 0,
+            "entropy": 3.642149881636906
+        },
+        "recommendation": "This URL appears to be safe.",
+        "timestamp": "2026-05-12T12:24:08.494848"
+    },
+    {
+        "url": "https://github.com/",
+        "prediction": "Safe",
+        "confidence": 94.0,
+        "risk_level": "Low",
+        "features": {
+            "url_length": 19,
+            "num_dots": 1,
+            "https": 1,
+            "is_ip": 0,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 0,
+            "entropy": 3.642149881636906
+        },
+        "recommendation": "This URL appears to be safe.",
+        "timestamp": "2026-05-12T11:55:06.973965"
+    },
+    {
+        "url": "http://apple-support-verify-id.comhttps://github.com/",
+        "prediction": "Phishing",
+        "confidence": 98.0,
+        "risk_level": "High",
+        "features": {
+            "url_length": 53,
+            "num_dots": 2,
+            "https": 0,
+            "is_ip": 0,
+            "special_chars": 3,
+            "num_hyphens": 3,
+            "suspicious_keywords": 1,
+            "num_subdomains": 0,
+            "entropy": 4.2628498792472636
+        },
+        "recommendation": "Avoid visiting this website. It exhibits strong phishing characteristics.",
+        "timestamp": "2026-05-12T11:54:58.791474"
+    },
+    {
+        "url": "http://apple-support-verify-id.com",
+        "prediction": "Phishing",
+        "confidence": 100.0,
+        "risk_level": "High",
+        "features": {
+            "url_length": 34,
+            "num_dots": 1,
+            "https": 0,
+            "is_ip": 0,
+            "special_chars": 3,
+            "num_hyphens": 3,
+            "suspicious_keywords": 1,
+            "num_subdomains": 0,
+            "entropy": 4.172185915404347
+        },
+        "recommendation": "Avoid visiting this website. It exhibits strong phishing characteristics.",
+        "timestamp": "2026-05-12T11:54:37.643399"
+    },
+    {
+        "url": " http://www.testingmcafeesites.com/testcat_au.html",
+        "prediction": "Phishing",
+        "confidence": 80.0,
+        "risk_level": "High",
+        "features": {
+            "url_length": 50,
+            "num_dots": 3,
+            "https": 0,
+            "is_ip": 0,
+            "special_chars": 1,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 1,
+            "entropy": 4.030490379766755
+        },
+        "recommendation": "Avoid visiting this website. It exhibits strong phishing characteristics.",
+        "timestamp": "2026-05-11T23:25:42.934881"
+    },
+    {
+        "url": "https://www.hackthissite.org/",
+        "prediction": "Safe",
+        "confidence": 65.0,
+        "risk_level": "Low",
+        "features": {
+            "url_length": 29,
+            "num_dots": 2,
+            "https": 1,
+            "is_ip": 0,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 1,
+            "entropy": 3.7883413396567494
+        },
+        "recommendation": "This URL appears to be safe.",
+        "timestamp": "2026-05-11T23:25:20.188745"
+    },
+    {
+        "url": "https://www.fb.com",
+        "prediction": "Safe",
+        "confidence": 100.0,
+        "risk_level": "Low",
+        "features": {
+            "url_length": 18,
+            "num_dots": 2,
+            "https": 1,
+            "is_ip": 0,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 1,
+            "entropy": 3.5724312513221195
+        },
+        "recommendation": "This URL appears to be safe.",
+        "timestamp": "2026-05-11T23:24:33.292275"
+    },
+    {
+        "url": "http://www.testingmcafeesites.com/testcat_an.html",
+        "prediction": "Phishing",
+        "confidence": 73.0,
+        "risk_level": "High",
+        "features": {
+            "url_length": 49,
+            "num_dots": 3,
+            "https": 0,
+            "is_ip": 0,
+            "special_chars": 1,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 1,
+            "entropy": 3.927601874719322
+        },
+        "recommendation": "Avoid visiting this website. It exhibits strong phishing characteristics.",
+        "timestamp": "2026-05-11T21:52:47.625763"
+    },
+    {
+        "url": "https://www.instagram.com/",
+        "prediction": "Safe",
+        "confidence": 73.0,
+        "risk_level": "Low",
+        "features": {
+            "url_length": 26,
+            "num_dots": 2,
+            "https": 1,
+            "is_ip": 0,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 1,
+            "entropy": 3.8441065448145375
+        },
+        "recommendation": "This URL appears to be safe.",
+        "timestamp": "2026-05-11T21:41:06.854800"
+    },
+    {
+        "url": "https://www.reddit.com",
+        "prediction": "Safe",
+        "confidence": 100.0,
+        "risk_level": "Low",
+        "features": {
+            "url_length": 22,
+            "num_dots": 2,
+            "https": 1,
+            "is_ip": 0,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 1,
+            "entropy": 3.754441845713345
+        },
+        "recommendation": "This URL appears to be safe.",
+        "timestamp": "2026-05-11T21:40:39.967377"
+    },
+    {
+        "url": "http://amazon-security-alert.net",
+        "prediction": "Phishing",
+        "confidence": 94.0,
+        "risk_level": "High",
+        "features": {
+            "url_length": 32,
+            "num_dots": 1,
+            "https": 0,
+            "is_ip": 0,
+            "special_chars": 2,
+            "num_hyphens": 2,
+            "suspicious_keywords": 0,
+            "num_subdomains": 0,
+            "entropy": 4.090018266288633
+        },
+        "recommendation": "Avoid visiting this website. It exhibits strong phishing characteristics.",
+        "timestamp": "2026-05-11T21:40:16.108733"
+    },
+    {
+        "url": "http://192.168.1.100/login",
+        "prediction": "Phishing",
+        "confidence": 73.0,
+        "risk_level": "High",
+        "features": {
+            "url_length": 26,
+            "num_dots": 3,
+            "https": 0,
+            "is_ip": 1,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 1,
+            "num_subdomains": 2,
+            "entropy": 3.873140679513133
+        },
+        "recommendation": "Avoid visiting this website. It exhibits strong phishing characteristics.",
+        "timestamp": "2026-05-11T21:39:32.907487"
+    },
+    {
+        "url": "https://chatgpt.com/",
+        "prediction": "Safe",
+        "confidence": 94.0,
+        "risk_level": "Low",
+        "features": {
+            "url_length": 20,
+            "num_dots": 1,
+            "https": 1,
+            "is_ip": 0,
+            "special_chars": 0,
+            "num_hyphens": 0,
+            "suspicious_keywords": 0,
+            "num_subdomains": 0,
+            "entropy": 3.384183719779189
+        },
+        "recommendation": "This URL appears to be safe.",
+        "timestamp": "2026-05-11T21:37:18.533404"
+    }
+]
